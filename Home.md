@@ -15,8 +15,14 @@
 `##Linux:`
 `os.system("xdg-open " + glb_file_path)`
 
-5. Cd into the downloaded directory and run the code with 
+5. Replace the OpenAI and Meshy.AI keys in physics-visualizer.py with your respective Keys. You need to make accounts on both websites, generate API keys, and paste them in the code where it's stated they are needed.
+
+6. Cd into the downloaded directory and run the code with 
 
 `python physics-visualizer.py`
 
-6. Enter the physics problem and wait a long time. It will render and display on your computer, no action on your part is required. Just make sure you have an internet connection.
+7. Enter the physics problem and wait a long time. It will render and display on your computer, no action on your part is required. Just make sure you have an internet connection. Be prepared to wait 2-4 minutes for generation. The more complex a problem, the longer it takes.
+
+
+
+![image](https://github.com/strombolini/3d-physics-visualizer/assets/67758577/4ffd584d-51ae-4c08-812a-dbb336992634)
