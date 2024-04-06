@@ -1,7 +1,7 @@
 1. Install Python
 2. Install the dependencies by running this in cmd.exe:
 
-`python pip install requests json pyglet openai`
+`python pip install requests json pyglet openai`tqdm
 
 3. Download physics-visualizer.py from the main github page
 4. If you are not running Windows, replace this line of Windows code in physics-visualizer.py with your corresponding platform's line of code.
