@@ -29,4 +29,5 @@ Here are some real examples (not cherry-picked):
 ![image](https://github.com/strombolini/3d-physics-visualizer/assets/67758577/addd7284-22cf-4d47-aa0f-21145983a3dd)
 ![image](https://github.com/strombolini/3d-physics-visualizer/assets/67758577/c312cdb5-d824-4106-b861-bf294fc21866)
 ![image](https://github.com/strombolini/3d-physics-visualizer/assets/67758577/12ab3a3e-27b9-4f8d-a28c-a005eaed55b7)
+![image](https://github.com/strombolini/3d-physics-visualizer/assets/67758577/9c305f75-426a-4ede-aad7-8dc32178feed)
 
