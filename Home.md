@@ -34,4 +34,4 @@ Here are some real examples (not cherry-picked):
 
 ![image](https://github.com/strombolini/3d-physics-visualizer/assets/67758577/20cd2062-1e03-49ba-b822-5750178f843c)
 
-
+Beautiful! 
