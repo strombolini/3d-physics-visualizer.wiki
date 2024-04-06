@@ -24,5 +24,8 @@
 7. Enter the physics problem and wait It will render and display on your computer in 2-4 minutes, no action on your part is required. Just make sure you have an internet connection. The more complex a problem, the longer it takes.
 
 
+Here are some real examples (not cherry-picked):
 
 ![image](https://github.com/strombolini/3d-physics-visualizer/assets/67758577/4ffd584d-51ae-4c08-812a-dbb336992634)
+![image](https://github.com/strombolini/3d-physics-visualizer/assets/67758577/c312cdb5-d824-4106-b861-bf294fc21866)
+
