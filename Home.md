@@ -35,3 +35,9 @@ Here are some real examples (not cherry-picked):
 ![image](https://github.com/strombolini/3d-physics-visualizer/assets/67758577/20cd2062-1e03-49ba-b822-5750178f843c)
 
 Beautiful! 
+
+How it Works: (simplified)
+
+![image](https://github.com/strombolini/3d-physics-visualizer/assets/67758577/716e859d-f8be-4c6c-8381-c7d5d7ef7729)
+
+
