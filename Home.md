@@ -14,7 +14,9 @@
 
 `##Linux:`
 `os.system("xdg-open " + glb_file_path)`
+
 5. Cd into the downloaded directory and run the code with 
 
 `python physics-visualizer.py`
-6. Enter the physics problem and wait a long time hahaha.
+
+6. Enter the physics problem and wait a long time. It will render and display on your computer, no action on your part is required. Just make sure you have an internet connection.
