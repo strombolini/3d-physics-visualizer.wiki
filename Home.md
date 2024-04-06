@@ -21,7 +21,7 @@
 
 `python physics-visualizer.py`
 
-7. Enter the physics problem and wait a long time. It will render and display on your computer, no action on your part is required. Just make sure you have an internet connection. Be prepared to wait 2-4 minutes for generation. The more complex a problem, the longer it takes.
+7. Enter the physics problem and wait It will render and display on your computer in 2-4 minutes, no action on your part is required. Just make sure you have an internet connection. The more complex a problem, the longer it takes.
 
 
 
