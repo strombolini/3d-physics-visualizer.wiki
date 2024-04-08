@@ -48,6 +48,8 @@ Empire state building
 
 ![image](https://github.com/strombolini/3d-physics-visualizer/assets/67758577/29aed0bd-c787-48a8-b883-124dcc8a7ca0)
 
+New York City
+
 Eclipse
 
 ![image](https://github.com/strombolini/3d-physics-visualizer/assets/67758577/9ecb5328-757e-4bd1-83db-3e950e39fb58)
