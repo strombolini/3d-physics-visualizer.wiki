@@ -45,4 +45,8 @@ How it Works: (simplified)
 ![image](https://github.com/strombolini/3d-physics-visualizer/assets/67758577/9b814190-f58a-4a58-be79-e4e3ebb35f33)
 
 Empire state building 
+
 ![image](https://github.com/strombolini/3d-physics-visualizer/assets/67758577/29aed0bd-c787-48a8-b883-124dcc8a7ca0)
+
+Eclipse
+
