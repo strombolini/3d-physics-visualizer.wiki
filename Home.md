@@ -1,7 +1,7 @@
 1. Install Python
 2. Install the dependencies by running this in cmd.exe:
 
-`python pip install requests json pyglet openai`tqdm
+`python pip install requests json pyglet openai tqdm`
 
 3. Download physics-visualizer.py from the main github page
 4. If you are not running Windows, replace this line of Windows code in physics-visualizer.py with your corresponding platform's line of code.
@@ -40,4 +40,7 @@ How it Works: (simplified)
 
 ![image](https://github.com/strombolini/3d-physics-visualizer/assets/67758577/716e859d-f8be-4c6c-8381-c7d5d7ef7729)
 
+![image](https://github.com/strombolini/3d-physics-visualizer/assets/67758577/a8ee5f91-3139-4ae9-b57e-1fa5c43e0a1f)
+![image](https://github.com/strombolini/3d-physics-visualizer/assets/67758577/72148058-0140-4bd9-92ef-6a14cb2a888f)
+![image](https://github.com/strombolini/3d-physics-visualizer/assets/67758577/9b814190-f58a-4a58-be79-e4e3ebb35f33)
 
